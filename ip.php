@@ -50,5 +50,4 @@ if (in_array($ipAddress, $ipList)) {
 } else {
     echo json_encode(['result' => 'no']);
 }
-
 ?>
